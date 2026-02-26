@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gigra Game - Weltraum Browsergame</title>
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/portal.css">
+</head>
+<body>
+    <!-- Background -->
+    <div class="bg-overlay"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">GIGRA<span>GAME</span></a>
+            <nav class="nav">
+                <a href="#willkommen">Start</a>
+                <a href="#universen">Universen</a>
+                <a href="#screenshots">Screenshots</a>
+                <a href="#geschichte">Geschichte</a>
+                <a href="#community">Community</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="willkommen" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="section-title neon-text">Willkommen</h2>
+                <p class="hero-text">
+                    Gigra Game ist ein Browsergame, welches im Weltraum spielt. Als Herrscher über zunächst einen Planeten, baust du deine planetare Infrastruktur auf. Durch Ausbau der Rohstoffförderung, Erforschung neuer Technologien und Produktion von kampfbereiten Raumschiffen, dehnst du deinen Einfluss im Universum aus.
+                </p>
+                <p class="hero-subtext">
+                    Die heutige Version Gigra Game übernimmt nahezu vollständig die Spielmechaniken aus dem deutschen Browsergame Galaxywars, und vereint damit ein modernes Design mit nostalgischen Spielerlebnis.
+                </p>
+                <div class="hero-actions">
+                    <a href="#universen" class="btn btn-primary">Jetzt spielen</a>
+                    <a href="#geschichte" class="btn btn-secondary">Mehr erfahren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Universen Section -->
+    <section id="universen" class="section">
+        <div class="container">
+            <h2 class="section-title neon-text">Universen</h2>
+            <p class="section-intro">Wähle ein Universum und beginne deine Reise durch die Galaxie.</p>
+
+            <div class="universe-grid">
+
+                <div class="universe-card">
+                    <div class="universe-header">
+                        <span class="universe-status online"></span>
+                        <h3>Alpha</h3>
+                    </div>
+                    <p class="universe-description">Das erste Alpha Universum der neuen Gigra Generation.</p>
+                    <div class="universe-details">
+                        <div class="detail-row">
+                            <span class="label">Speed</span>
+                            <span class="value">10x / Fleet 20x</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Gestartet</span>
+                            <span class="value">Jan 2026</span>
+                        </div>
+                    </div>
+                    <div class="universe-actions">
+                        <a href="https://alpha1.gigra.stytex.cloud" class="btn btn-primary btn-small" target="_blank">Spielen</a>
+                        <a href="https://alpha1.gigra.stytex.cloud/register" class="btn btn-secondary btn-small" target="_blank">Registrieren</a>
+                    </div>
+                </div>
+
+                <div class="universe-card coming-soon">
+                    <div class="universe-header">
+                        <span class="universe-status offline"></span>
+                        <h3>Beta</h3>
+                    </div>
+                    <p class="universe-description">Offenere Beta Runde der neuen Version.</p>
+                    <div class="universe-details">
+                        <div class="detail-row">
+                            <span class="label">Speed</span>
+                            <span class="value">10x / Fleet 5x</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Status</span>
+                            <span class="value">Geplant</span>
+                        </div>
+                    </div>
+                    <div class="universe-actions">
+                        <span class="btn btn-disabled btn-small">Demnächst</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section id="screenshots" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title neon-text">Screenshots</h2>
+            <p class="section-intro">Einblicke in die Welt von Gigra Game.</p>
+
+            <div class="screenshots-grid">
+                <div class="screenshot-item" data-label="Übersicht">
+                    <img src="assets/screen-1.png" alt="Übersicht - Planetenübersicht mit Ressourcen und Ereignissen">
+                </div>
+                <div class="screenshot-item" data-label="Galaxie">
+                    <img src="assets/screen-2.png" alt="Galaxie - Übersicht des Sonnensystems">
+                </div>
+                <div class="screenshot-item" data-label="Gebäude">
+                    <img src="assets/screen-3.png" alt="Gebäude - Bauübersicht mit Minen und Infrastruktur">
+                </div>
+                <div class="screenshot-item" data-label="Werft">
+                    <img src="assets/screen-4.png" alt="Werft - Schiffsdetails und Statistiken">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Geschichte Section -->
+    <section id="geschichte" class="section">
+        <div class="container">
+            <h2 class="section-title neon-text">Geschichte von Gigra Game</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Gigra Game 1 <span class="year">2006</span></h3>
+                        <p>Gigra Game 1 entstand Anfang 2006 auf Basis eines GW-Klons (ein Spiel was eine Kopie von Galaxywars darstellt). In diesem Spiel wurden sämtliche GW Gebäude, Forschungen, Schiffe usw. durch eigene ersetzt. Die Runde erreichte mit ca. 300 Spielern eine kleine Bekanntheit.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Gigra Game II - Masters of Krikkit <span class="year">2008</span></h3>
+                        <p>Gigra Game 2, oder auch Gigra Game II Masters of Krikkit (thematisch angelehnt an das Sci-Fi Universum von Douglas Adams' Per Anhalter durch die Galaxis) entstand dann auf der Basis eines OGame-Klons. Dort gab es insbesondere den Rohstoff "Energie", Monde und Schiffe, die Monde und Planeten zerstören konnten. Diese Version von Gigra sprach eine größere Community der Spieler von OGame an, weshalb es mit rund 4000 Spielern die größte Bekanntheit erlangte.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Gigra III <span class="year">2011</span></h3>
+                        <p>Gigra III wurde dann erstmals auf einer eigenen Codebasis (Codename Gigra Empire) entwickelt. Obwohl es immer noch viele OGame Funktionen wie Monde und rundenbasiertes Kampfsystem hatte, wurde es wieder ähnlicher zu GW.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>GigraWars <span class="year">2012</span></h3>
+                        <p>Als Gigra III gerade am Anlaufen war, wurde 2012 das Ende des ursprünglichen Galaxywars angekündigt und umgesetzt. Der Code von Gigra III wurde kopiert und zu einer Kopie von Galaxywars umgestaltet. Um die Abkürzung "GW" zu sichern, wurde diese parallele Version GigraWars genannt. Durch die intensivere Nutzung von dem Spiel der nahezu gänzlichen GW Community entstand intern die Version Gigra Game 4. Die Änderungen wurden für sowohl Gigra-Game als auch GigraWars verwendet.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Übergabe <span class="year">2014–2015</span></h3>
+                        <p>Durch den Erfolg von GigraWars wurde die Nachfrage an Gigra-Game immer geringer. Ende 2014 wurde es abgekündigt und gegen Ende 2015 lief die Runde aus. Gigrawars wurde Ende 2014 an den heutigen Betreiber DaBu abgegeben. Die Entwicklung von Gigrawars wurde fortan auf einer anderen Basis weitergeführt.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker active"></div>
+                    <div class="timeline-content">
+                        <h3>Gigra Game <span class="year">2025–2026</span></h3>
+                        <p>2025 wurde der erste Grundstein für die neue Version gelegt, die seit Januar 2026 neu entwickelt wird. Diese heißt intern einfach nur "Gigra" und ist wie das Gigrawars ein Klon von Galaxywars.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community / Discord Section -->
+    <section id="community" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title neon-text">Community</h2>
+            <p class="section-intro">Werde Teil der Gigra Community und tausche dich mit anderen Spielern aus.</p>
+
+            <div class="discord-card">
+                <div class="discord-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 127.14 96.36">
+                        <path fill="currentColor" d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
+                    </svg>
+                </div>
+                <div class="discord-content">
+                    <h3>Discord Server</h3>
+                    <p>Diskutiere Strategien, finde Allianzen und bleibe über Updates informiert.</p>
+                    <a href="https://discord.gg/HERzt6fe" class="btn btn-discord" target="_blank" rel="noopener">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 127.14 96.36">
+                            <path fill="currentColor" d="M107.7,8.07A105.15,105.15,0,0,0,81.47,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,49,6.83,72.37,72.37,0,0,0,45.64,0,105.89,105.89,0,0,0,19.39,8.09C2.79,32.65-1.71,56.6.54,80.21h0A105.73,105.73,0,0,0,32.71,96.36,77.7,77.7,0,0,0,39.6,85.25a68.42,68.42,0,0,1-10.85-5.18c.91-.66,1.8-1.34,2.66-2a75.57,75.57,0,0,0,64.32,0c.87.71,1.76,1.39,2.66,2a68.68,68.68,0,0,1-10.87,5.19,77,77,0,0,0,6.89,11.1A105.25,105.25,0,0,0,126.6,80.22h0C129.24,52.84,122.09,29.11,107.7,8.07ZM42.45,65.69C36.18,65.69,31,60,31,53s5-12.74,11.43-12.74S54,46,53.89,53,48.84,65.69,42.45,65.69Zm42.24,0C78.41,65.69,73.25,60,73.25,53s5-12.74,11.44-12.74S96.23,46,96.12,53,91.08,65.69,84.69,65.69Z"/>
+                        </svg>
+                        Discord beitreten
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-small">GIGRA<span>GAME</span></span>
+                    <p>Ein Weltraum-Browsergame</p>
+                </div>
+                <div class="footer-links">
+                    <a href="impressum.html">Impressum</a>
+                    <a href="datenschutz.html">Datenschutz</a>
+                    <a href="https://discord.gg/HERzt6fe" target="_blank" rel="noopener">Discord</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gigra Game. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

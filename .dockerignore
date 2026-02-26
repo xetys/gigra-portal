@@ -1,0 +1,21 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dev files
+*.md
+Makefile
+
+# Deploy (not needed in image, nginx.conf is copied explicitly)
+deploy/k8s
+deploy/helm

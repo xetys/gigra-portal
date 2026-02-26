@@ -1,0 +1,32 @@
+{
+  "universes": [
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "url": "https://alpha1.gigra.stytex.cloud",
+      "description": "Das erste Alpha Universum der neuen Gigra Generation.",
+      "speed": {
+        "resources": 10,
+        "infrastructure": 10,
+        "fleet": 20
+      },
+      "start_date": "2026-01-15",
+      "end_date": null,
+      "status": "online"
+    },
+    {
+      "id": "beta",
+      "name": "Beta",
+      "url": "https://beta1.gigra-game.de",
+      "description": "Offenere Beta Runde der neuen Version.",
+      "speed": {
+        "resources": 10,
+        "infrastructure": 10,
+        "fleet": 5
+      },
+      "start_date": null,
+      "end_date": null,
+      "status": "planned"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+# Default values for gigra-portal
+
+replicaCount: 2
+
+image:
+  repository: ghcr.io/xetys/gigra/portal
+  tag: 20260205-2
+  pullPolicy: Always
+  secretName: regcred
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: true
+  className: nginx
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    cert-manager.io/cluster-issuer: "letsencrypt-prod"
+  hosts:
+    - host: gigra-game.de
+      paths:
+        - path: /
+          pathType: Prefix
+    - host: www.gigra-game.de
+      paths:
+        - path: /
+          pathType: Prefix
+  tls:
+    - secretName: gigra-portal-tls
+      hosts:
+        - gigra-game.de
+        - www.gigra-game.de
+
+resources:
+  requests:
+    memory: "32Mi"
+    cpu: "10m"
+  limits:
+    memory: "64Mi"
+    cpu: "100m"
+
+autoscaling:
+  enabled: false
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 80
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
